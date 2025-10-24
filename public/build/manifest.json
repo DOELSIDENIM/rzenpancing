@@ -1,0 +1,38 @@
+{
+  "resources/css/animation.css": {
+    "file": "assets/animation-TsOrJ1jt.css",
+    "src": "resources/css/animation.css",
+    "isEntry": true,
+    "names": [
+      "animation.css"
+    ]
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-CyynOShU.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/css/style.css": {
+    "file": "assets/style-YnxLrBOg.css",
+    "src": "resources/css/style.css",
+    "isEntry": true,
+    "names": [
+      "style.css"
+    ]
+  },
+  "resources/js/animation.js": {
+    "file": "assets/animation-F4lDjWbq.js",
+    "name": "animation",
+    "src": "resources/js/animation.js",
+    "isEntry": true
+  },
+  "resources/js/main.js": {
+    "file": "assets/main-BGFe466i.js",
+    "name": "main",
+    "src": "resources/js/main.js",
+    "isEntry": true
+  }
+}
